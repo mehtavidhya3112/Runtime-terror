@@ -1,0 +1,31 @@
+[
+    {
+        "id": "ALT-9999",
+        "timestamp": "2026-06-20T13:55:41.854510",
+        "entity_id": "USR-142",
+        "risk_score": 95.5,
+        "severity": "Critical",
+        "threat_type": "brute_force",
+        "recommendation": [
+            "Lock account",
+            "Force password reset",
+            "Block source IP"
+        ],
+        "status": "Active"
+    },
+    {
+        "id": "ALT-1001",
+        "timestamp": "2026-06-20T13:55:48.048256",
+        "entity_id": "USR-TEST",
+        "risk_score": 87.5,
+        "severity": "High",
+        "threat_type": "impossible_travel",
+        "status": "Resolved",
+        "recommendation": [
+            "Suspend session",
+            "Require identity verification",
+            "Flag IP addresses for review"
+        ],
+        "resolved_at": "2026-06-20T13:55:52.118593"
+    }
+]

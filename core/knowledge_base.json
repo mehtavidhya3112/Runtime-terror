@@ -1,0 +1,7 @@
+{
+    "brute_force": ["Lock user account", "Force MFA re-authentication", "Block originating IP address at firewall"],
+    "port_scan": ["Drop traffic from source IP", "Verify external firewall rules", "Flag for manual review"],
+    "exfiltration": ["Sever active connection immediately", "Isolate device from network", "Audit recently accessed files"],
+    "impossible_travel": ["Suspend session", "Require identity verification", "Flag IP addresses for review"],
+    "unknown_anomaly": ["Quarantine entity", "Escalate to Tier 2 Analyst", "Review raw logs for last 1 hour"]
+}
